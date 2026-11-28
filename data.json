@@ -436,6 +436,16 @@
   ],
   "videos": [
     {
+      "id": "BV1yr1uzNEfu",
+      "url": "https://www.bilibili.com/video/BV1yr1uzNEfu",
+      "level": "冲分",
+      "tag": "打法",
+      "author": "MK2大玉",
+      "title": "王者万象棋:嫦小娥双挂流教程与实战，嫦小娥最强打法？把把都能这样玩？",
+      "desc": "-",
+      "featured": false
+    },
+    {
       "id": "BV14WyBzjEuV",
       "url": "https://www.bilibili.com/video/BV14WyBzjEuV",
       "level": "进阶",
@@ -486,12 +496,12 @@
       "featured": false
     },
     {
-      "id": "BV1i31tzBErM",
-      "url": "https://www.bilibili.com/video/BV1i31tzBErM",
-      "level": "入门",
+      "id": "BV1wK1uzFE24",
+      "url": "https://www.bilibili.com/video/BV1wK1uzFE24",
+      "level": "进阶",
       "tag": "打法",
-      "author": "丰川祥子-王者万象棋",
-      "title": "王者万象棋帝临正确教学",
+      "author": "曲终ゞ",
+      "title": "王者万象棋S2新赛季，新玩法速报",
       "desc": "",
       "featured": false
     },
@@ -536,22 +546,32 @@
       "featured": false
     },
     {
-      "id": "BV1KJ1JzcE3P",
-      "url": "https://www.bilibili.com/video/BV1KJ1JzcE3P",
+      "id": "BV1Ac1TzREa1",
+      "url": "https://www.bilibili.com/video/BV1Ac1TzREa1",
       "level": "入门",
       "tag": "打法",
-      "author": "小王今天不迟到",
-      "title": "【王者万象棋】阿离狄仁杰保姆级教学适合上分，新手也可以简简单单吃鸡",
+      "author": "游戏世界阿伟",
+      "title": "万象棋S2赛季，钻石狂潮逆天阿珂卡包教学！",
       "desc": "-",
       "featured": false
     },
     {
-      "id": "BV1ug1JzTEDf",
-      "url": "https://www.bilibili.com/video/BV1ug1JzTEDf",
-      "level": "冲分",
+      "id": "BV1Hx1Mz4ETS",
+      "url": "https://www.bilibili.com/video/BV1Hx1Mz4ETS",
+      "level": "入门",
       "tag": "打法",
-      "author": "药老的救赎",
-      "title": "王者万象棋AI全自动下棋自动上分上王者",
+      "author": "寒江吖",
+      "title": "伞李信太超模辣！看不懂的伤害+看不懂的坦度！打谁都是借过一下！全局教学解说【王者万象棋】",
+      "desc": "",
+      "featured": false
+    },
+    {
+      "id": "BV1i31tzBErM",
+      "url": "https://www.bilibili.com/video/BV1i31tzBErM",
+      "level": "入门",
+      "tag": "打法",
+      "author": "丰川祥子-王者万象棋",
+      "title": "王者万象棋帝临正确教学",
       "desc": "",
       "featured": false
     },
@@ -563,66 +583,6 @@
       "author": "游戏世界阿伟",
       "title": "钻石狂潮T0卡包，契约起舞全局教学！",
       "desc": "-",
-      "featured": false
-    },
-    {
-      "id": "BV1Pj14zjEPD",
-      "url": "https://www.bilibili.com/video/BV1Pj14zjEPD",
-      "level": "入门",
-      "tag": "打法",
-      "author": "寒江吖",
-      "title": "庄小鱼木兰！前中期高压局！血流不止只有一门还开歪了！全局教学解说【王者万象棋】",
-      "desc": "",
-      "featured": false
-    },
-    {
-      "id": "BV1rJ14zVEip",
-      "url": "https://www.bilibili.com/video/BV1rJ14zVEip",
-      "level": "入门",
-      "tag": "打法",
-      "author": "柯兰斯藕",
-      "title": "《王者万象棋》游戏实况攻略副本教学日常集锦片段（二）【我的游戏扶贫日常（王者万象棋S1创作激励）】",
-      "desc": "",
-      "featured": false
-    },
-    {
-      "id": "BV1rJ14zVE2b",
-      "url": "https://www.bilibili.com/video/BV1rJ14zVE2b",
-      "level": "入门",
-      "tag": "打法",
-      "author": "柯兰斯藕",
-      "title": "《王者万象棋》游戏实况攻略副本教学日常集锦片段（三）【我的游戏扶贫日常（王者万象棋S1创作激励）】",
-      "desc": "",
-      "featured": false
-    },
-    {
-      "id": "BV1kJ14zVEuf",
-      "url": "https://www.bilibili.com/video/BV1kJ14zVEuf",
-      "level": "入门",
-      "tag": "打法",
-      "author": "柯兰斯藕",
-      "title": "《王者万象棋》游戏实况攻略副本教学日常集锦片段（五）【我的游戏扶贫日常（王者万象棋S1创作激励）】",
-      "desc": "",
-      "featured": false
-    },
-    {
-      "id": "BV1rJ14zVEqd",
-      "url": "https://www.bilibili.com/video/BV1rJ14zVEqd",
-      "level": "入门",
-      "tag": "打法",
-      "author": "柯兰斯藕",
-      "title": "《王者万象棋》游戏实况攻略副本教学日常集锦片段（四）【我的游戏扶贫日常（王者万象棋S1创作激励）】",
-      "desc": "",
-      "featured": false
-    },
-    {
-      "id": "BV1rJ14z5EQq",
-      "url": "https://www.bilibili.com/video/BV1rJ14z5EQq",
-      "level": "入门",
-      "tag": "打法",
-      "author": "柯兰斯藕",
-      "title": "《王者万象棋》游戏实况攻略副本教学日常集锦片段（一）【我的游戏扶贫日常（王者万象棋S1创作激励）】",
-      "desc": "",
       "featured": false
     },
     {
@@ -656,16 +616,6 @@
       "featured": false
     },
     {
-      "id": "BV1gpykzeEaT",
-      "url": "https://www.bilibili.com/video/BV1gpykzeEaT",
-      "level": "冲分",
-      "tag": "新棋手",
-      "author": "执笔粉红颜",
-      "title": "伞海月999阵容成型就是吃鸡的时候？ #王者万象棋手养成记 #王者万象棋 #王者万象棋正式上线 #王者万象棋日常 #原来你也玩万象棋",
-      "desc": "伞海月999阵容成型就是吃鸡的时候？ #王者万象棋手养成记 #王者万象棋 #王者万象棋正式上线 #王",
-      "featured": false
-    },
-    {
       "id": "BV1kC1Nz7EKb",
       "url": "https://www.bilibili.com/video/BV1kC1Nz7EKb",
       "level": "入门",
@@ -673,46 +623,6 @@
       "author": "小王今天不迟到",
       "title": "S1－S2最强棋手：赢律！经济王来了。全流程教学：河洛花木兰",
       "desc": "-",
-      "featured": false
-    },
-    {
-      "id": "BV1gy1KziE1X",
-      "url": "https://www.bilibili.com/video/BV1gy1KziE1X",
-      "level": "进阶",
-      "tag": "新棋手",
-      "author": "炉子的绿舌头",
-      "title": "香香打各个棋手需要注意啥",
-      "desc": "-",
-      "featured": false
-    },
-    {
-      "id": "BV1B21AzqEwe",
-      "url": "https://www.bilibili.com/video/BV1B21AzqEwe",
-      "level": "进阶",
-      "tag": "新棋手",
-      "author": "雪影公主宝宝",
-      "title": "【王者万象棋】发明项目：明先生山鬼流",
-      "desc": "对面好不容易拆掉我的图腾，山鬼和机关傀儡怎么还一起升级了？这期教你玩明先生山鬼流。前期让米莱狄和蒙恬",
-      "featured": false
-    },
-    {
-      "id": "BV1az14z8Env",
-      "url": "https://www.bilibili.com/video/BV1az14z8Env",
-      "level": "进阶",
-      "tag": "新棋手",
-      "author": "执笔粉红颜",
-      "title": "其实你在选出棋手那一刻，就已经被看穿了？ #王者万象棋手养成记 #王者万象棋 #王者万象棋正式上线 #王者万象棋日常 #原来你也玩万象棋",
-      "desc": "其实你在选出棋手那一刻，就已经被看穿了？ #王者万象棋手养成记 #王者万象棋 #王者万象棋正式上线 ",
-      "featured": false
-    },
-    {
-      "id": "BV1QP1bzwEqh",
-      "url": "https://www.bilibili.com/video/BV1QP1bzwEqh",
-      "level": "进阶",
-      "tag": "新棋手",
-      "author": "王者万象棋我不是狙神",
-      "title": "万象棋上最坦荡的输赢建木盘古",
-      "desc": "【万象棋・棋盘偏爱录 EP.71】\n背景先说：盘古是超智慧体先锋，和女娲一同乘方舟降临王者大陆。众神",
       "featured": false
     },
     {
@@ -733,6 +643,96 @@
       "author": "歪掰掰",
       "title": "【王者万象棋】闹闹河洛偷分公式化打法，全流程保姆级对战教学解说！帝临调整实战削弱？",
       "desc": "",
+      "featured": false
+    },
+    {
+      "id": "BV1JHWX6GE34",
+      "url": "https://www.bilibili.com/video/BV1JHWX6GE34",
+      "level": "冲分",
+      "tag": "版本更新",
+      "author": "程_米汤",
+      "title": "S2阿离T0打法_女帝伞木兰_不需要遗志_王者万象棋",
+      "desc": "S2体验服再出猛料\n阿狸全新 T0 级体系，不需要遗志！ 利用真假女帝 + 河洛古币疯狂堆等级，干将",
+      "featured": false
+    },
+    {
+      "id": "BV1W4WL6VEbz",
+      "url": "https://www.bilibili.com/video/BV1W4WL6VEbz",
+      "level": "冲分",
+      "tag": "版本更新",
+      "author": "程_米汤",
+      "title": "武凤新打法_前三率T0_三分不倒转_王者万象棋",
+      "desc": "武凤版本冲分必看！自研**三分不倒转**阵容，前三率 T0 强度！\n不靠曹操，卡 4 本疯狂叠等级，",
+      "featured": false
+    },
+    {
+      "id": "BV1G61PzhEVV",
+      "url": "https://www.bilibili.com/video/BV1G61PzhEVV",
+      "level": "进阶",
+      "tag": "版本更新",
+      "author": "格温的录像机",
+      "title": "[录播] taoz（王者万象棋） 2026-11-28 07点场 版本的顺行者",
+      "desc": "直播回放\n版本的顺行者",
+      "featured": false
+    },
+    {
+      "id": "BV1VZ1tzTEZp",
+      "url": "https://www.bilibili.com/video/BV1VZ1tzTEZp",
+      "level": "进阶",
+      "tag": "版本更新",
+      "author": "万象小尼",
+      "title": "万象棋s1赛季末，盘点当前版本棋手从夯到拉排名万",
+      "desc": "",
+      "featured": false
+    },
+    {
+      "id": "BV1gM1JzBEUL",
+      "url": "https://www.bilibili.com/video/BV1gM1JzBEUL",
+      "level": "冲分",
+      "tag": "版本更新",
+      "author": "清风-收藏版",
+      "title": "王者万象棋哪些棋手已经成为版本陷阱,哪些棋手好上分？",
+      "desc": "-",
+      "featured": false
+    },
+    {
+      "id": "BV1tiy2zgEpN",
+      "url": "https://www.bilibili.com/video/BV1tiy2zgEpN",
+      "level": "进阶",
+      "tag": "版本更新",
+      "author": "格温的录像机",
+      "title": "[录播] taoz（王者万象棋） 2026-11-26 12点场 版本的顺行者",
+      "desc": "直播回放\n版本的顺行者",
+      "featured": false
+    },
+    {
+      "id": "BV1cJyrz2Ee7",
+      "url": "https://www.bilibili.com/video/BV1cJyrz2Ee7",
+      "level": "进阶",
+      "tag": "版本更新",
+      "author": "李白日做梦王者万象棋",
+      "title": "版本末期是摆烂还是娱乐还是备战S2 看看你是哪类玩家#王者万象棋",
+      "desc": "-",
+      "featured": false
+    },
+    {
+      "id": "BV1XhyqzQE5j",
+      "url": "https://www.bilibili.com/video/BV1XhyqzQE5j",
+      "level": "进阶",
+      "tag": "版本更新",
+      "author": "格温的录像机",
+      "title": "[录播] taoz（王者万象棋） 2026-11-25 05点场 版本的顺行者",
+      "desc": "直播回放\n版本的顺行者",
+      "featured": false
+    },
+    {
+      "id": "BV1YS1czoEA4",
+      "url": "https://www.bilibili.com/video/BV1YS1czoEA4",
+      "level": "进阶",
+      "tag": "版本更新",
+      "author": "何慕-王者万象棋",
+      "title": "【王者万象棋】S2体验服 1124版本速报二次更新",
+      "desc": "欢迎加入何慕万象棋粉丝群 915445412\nwiki：wzwxq.com\n备用：wanxiangq",
       "featured": false
     }
   ],
