@@ -496,6 +496,16 @@
       "featured": false
     },
     {
+      "id": "BV1Sd1gzyEXZ",
+      "url": "https://www.bilibili.com/video/BV1Sd1gzyEXZ",
+      "level": "进阶",
+      "tag": "打法",
+      "author": "东少带你玩游戏",
+      "title": "王者万象棋顶级毒瘤玩法 黑科技班叔奶屏流",
+      "desc": "-",
+      "featured": false
+    },
+    {
       "id": "BV1wK1uzFE24",
       "url": "https://www.bilibili.com/video/BV1wK1uzFE24",
       "level": "进阶",
@@ -503,6 +513,16 @@
       "author": "曲终ゞ",
       "title": "王者万象棋S2新赛季，新玩法速报",
       "desc": "",
+      "featured": false
+    },
+    {
+      "id": "BV1mB1uzTEqL",
+      "url": "https://www.bilibili.com/video/BV1mB1uzTEqL",
+      "level": "冲分",
+      "tag": "打法",
+      "author": "策马归林王者万象棋",
+      "title": "飞行员申请出战。#王者万象棋上分指南 #王者万象棋班叔攻略 #王者万象棋 #万象新星创作团#王者万象棋S1创作激励",
+      "desc": "-",
       "featured": false
     },
     {
@@ -523,26 +543,6 @@
       "author": "王哥368",
       "title": "君临天下！明先生君主刘邦天下流#王者万象棋明先生攻略 ＃王者万象棋上分指南 ＃王者万象棋 ＃万象新星创作团 #王者万象棋s1创作激励",
       "desc": "-",
-      "featured": false
-    },
-    {
-      "id": "BV1mT14zHEdP",
-      "url": "https://www.bilibili.com/video/BV1mT14zHEdP",
-      "level": "入门",
-      "tag": "打法",
-      "author": "兔雪睡着了",
-      "title": "（开荒第2节教学）新手试玩王者万象棋攻略站教你快速上手，萌新也能轻松玩明白【王者万象棋S1创作激励】",
-      "desc": "",
-      "featured": false
-    },
-    {
-      "id": "BV1mT14zHEa7",
-      "url": "https://www.bilibili.com/video/BV1mT14zHEa7",
-      "level": "入门",
-      "tag": "打法",
-      "author": "兔雪睡着了",
-      "title": "（开荒第3节教学）新手试玩王者万象棋攻略站教你快速上手，萌新也能轻松玩明白【王者万象棋S1创作激励】",
-      "desc": "",
       "featured": false
     },
     {
@@ -573,16 +573,6 @@
       "author": "丰川祥子-王者万象棋",
       "title": "王者万象棋帝临正确教学",
       "desc": "",
-      "featured": false
-    },
-    {
-      "id": "BV1NY1xz1E8L",
-      "url": "https://www.bilibili.com/video/BV1NY1xz1E8L",
-      "level": "入门",
-      "tag": "打法",
-      "author": "游戏世界阿伟",
-      "title": "钻石狂潮T0卡包，契约起舞全局教学！",
-      "desc": "-",
       "featured": false
     },
     {
@@ -626,16 +616,6 @@
       "featured": false
     },
     {
-      "id": "BV1G71xzdErj",
-      "url": "https://www.bilibili.com/video/BV1G71xzdErj",
-      "level": "进阶",
-      "tag": "新棋手",
-      "author": "鱼九九万象棋教学",
-      "title": "万象棋最区英雄没有之一！但是皮肤挺好看的～",
-      "desc": "-",
-      "featured": false
-    },
-    {
       "id": "BV1BQWv6ZEXf",
       "url": "https://www.bilibili.com/video/BV1BQWv6ZEXf",
       "level": "入门",
@@ -663,6 +643,36 @@
       "author": "程_米汤",
       "title": "武凤新打法_前三率T0_三分不倒转_王者万象棋",
       "desc": "武凤版本冲分必看！自研**三分不倒转**阵容，前三率 T0 强度！\n不靠曹操，卡 4 本疯狂叠等级，",
+      "featured": false
+    },
+    {
+      "id": "BV1qR1TzmEtW",
+      "url": "https://www.bilibili.com/video/BV1qR1TzmEtW",
+      "level": "进阶",
+      "tag": "版本更新",
+      "author": "九山夫0555",
+      "title": "王者万象棋阵容阵容周报EP012——平静的一周环境固定，木兰依旧霸榜",
+      "desc": "1.除了显示热度虚高的阵容，也增加了低估阵容展示。\n2.没有补丁影响游戏环境，平静的一周，享受游戏",
+      "featured": false
+    },
+    {
+      "id": "BV11v1jzpENS",
+      "url": "https://www.bilibili.com/video/BV11v1jzpENS",
+      "level": "进阶",
+      "tag": "版本更新",
+      "author": "万象懂哥",
+      "title": "S1顶端局前三率：嬴律11个版本全在前三，6版第一",
+      "desc": "王者万象棋S1哪个棋手前三率最高？S1回顾第3期，用动态柱状图看每个版本顶端局前三率排名怎么换。嬴律",
+      "featured": false
+    },
+    {
+      "id": "BV14W1Gz5Ed5",
+      "url": "https://www.bilibili.com/video/BV14W1Gz5Ed5",
+      "level": "进阶",
+      "tag": "版本更新",
+      "author": "格温的录像机",
+      "title": "[录播] taoz（王者万象棋） 2026-11-29 07点场 版本的顺行者",
+      "desc": "直播回放\n版本的顺行者",
       "featured": false
     },
     {
@@ -723,16 +733,6 @@
       "author": "格温的录像机",
       "title": "[录播] taoz（王者万象棋） 2026-11-25 05点场 版本的顺行者",
       "desc": "直播回放\n版本的顺行者",
-      "featured": false
-    },
-    {
-      "id": "BV1YS1czoEA4",
-      "url": "https://www.bilibili.com/video/BV1YS1czoEA4",
-      "level": "进阶",
-      "tag": "版本更新",
-      "author": "何慕-王者万象棋",
-      "title": "【王者万象棋】S2体验服 1124版本速报二次更新",
-      "desc": "欢迎加入何慕万象棋粉丝群 915445412\nwiki：wzwxq.com\n备用：wanxiangq",
       "featured": false
     }
   ],
