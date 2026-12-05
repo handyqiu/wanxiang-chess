@@ -496,6 +496,16 @@
       "featured": false
     },
     {
+      "id": "BV1F4khz5E4k",
+      "url": "https://www.bilibili.com/video/BV1F4khz5E4k",
+      "level": "冲分",
+      "tag": "打法",
+      "author": "小良王者万象棋",
+      "title": "S2最强快攻玩法，大河牛魔射！学会运营，万象棋新赛季快人一步！",
+      "desc": "-",
+      "featured": false
+    },
+    {
       "id": "BV1H8kvzZENn",
       "url": "https://www.bilibili.com/video/BV1H8kvzZENn",
       "level": "入门",
@@ -503,6 +513,16 @@
       "author": "寒江吖",
       "title": "玉环太难玩？cos玉环简单无脑999牢大！全局教学解说【王者万象棋】",
       "desc": "",
+      "featured": false
+    },
+    {
+      "id": "BV1sn1kzZELk",
+      "url": "https://www.bilibili.com/video/BV1sn1kzZELk",
+      "level": "进阶",
+      "tag": "打法",
+      "author": "劝抽拉黑",
+      "title": "王者万象棋玩法",
+      "desc": "-",
       "featured": false
     },
     {
@@ -536,16 +556,6 @@
       "featured": false
     },
     {
-      "id": "BV1BdkpzHEQJ",
-      "url": "https://www.bilibili.com/video/BV1BdkpzHEQJ",
-      "level": "进阶",
-      "tag": "新棋手",
-      "author": "程_米汤",
-      "title": "万象棋 S1 最终决赛_第一局_18回合_伞刘邦混沌裂隙马克镜",
-      "desc": "万象棋 S1 巅峰决赛局，罕见鏖战整整 18 回合！\n各路顶尖选手神仙天赋、神装拉满，伞刘邦、混沌裂",
-      "featured": false
-    },
-    {
       "id": "BV1LskmzSEm6",
       "url": "https://www.bilibili.com/video/BV1LskmzSEm6",
       "level": "冲分",
@@ -553,16 +563,6 @@
       "author": "沐川王者万象棋",
       "title": "上分棋手实力排行",
       "desc": "-",
-      "featured": false
-    },
-    {
-      "id": "BV1MxkrzREyV",
-      "url": "https://www.bilibili.com/video/BV1MxkrzREyV",
-      "level": "进阶",
-      "tag": "新棋手",
-      "author": "万象练习生阿辉",
-      "title": "是这样的吗？斑叔初体验全局实录",
-      "desc": "今天凑够钻石全款拿下了斑叔，但从来没了解过这个棋手，到底怎么玩啊，有没有大佬懂的来指教一下。",
       "featured": false
     },
     {
@@ -583,6 +583,16 @@
       "author": "知星菌",
       "title": "一个被调侃“B站三区”的教学主播，凭什么拿季军？",
       "desc": "尝试下人物转吧！\n\n很喜欢的一个全能棋手主播 入坑的开始  ！",
+      "featured": false
+    },
+    {
+      "id": "BV19HkpzyEmN",
+      "url": "https://www.bilibili.com/video/BV19HkpzyEmN",
+      "level": "入门",
+      "tag": "新棋手",
+      "author": "锅盔的蓝胖鱼",
+      "title": "人口只有7个位（万象棋·新手必亏5）",
+      "desc": "「新手必亏」第 5 节，讲人口。\n\n**人口不是花钱买的，是棋手等级带出来的：**\n\n| 状态 | ",
       "featured": false
     },
     {
@@ -626,13 +636,23 @@
       "featured": false
     },
     {
-      "id": "BV1ZEkszsEG9",
-      "url": "https://www.bilibili.com/video/BV1ZEkszsEG9",
+      "id": "BV1TdkhzsEGs",
+      "url": "https://www.bilibili.com/video/BV1TdkhzsEGs",
+      "level": "冲分",
+      "tag": "版本更新",
+      "author": "一改就中",
+      "title": "姜导已经是万象棋版本T0？玩家实测这么说！",
+      "desc": "记录一段游戏日常，聊聊最近的版本体验和上分心得。",
+      "featured": false
+    },
+    {
+      "id": "BV1fPk8zgEQ7",
+      "url": "https://www.bilibili.com/video/BV1fPk8zgEQ7",
       "level": "进阶",
       "tag": "版本更新",
-      "author": "白鸽90964",
-      "title": "S2特殊装备大调整，魂灭灵冠直接一刀砍废了？【王者万象棋】",
-      "desc": "万象棋交流群1091675052",
+      "author": "格温的录像机",
+      "title": "[录播] taoz（王者万象棋） 2026-12-05 07点场 版本的顺行者",
+      "desc": "直播回放\n版本的顺行者",
       "featured": false
     },
     {
@@ -643,6 +663,16 @@
       "author": "格温的录像机",
       "title": "[录播] taoz（王者万象棋） 2026-12-04 07点场 版本的顺行者",
       "desc": "直播回放\n版本的顺行者",
+      "featured": false
+    },
+    {
+      "id": "BV1fzkqzbEjz",
+      "url": "https://www.bilibili.com/video/BV1fzkqzbEjz",
+      "level": "进阶",
+      "tag": "版本更新",
+      "author": "脱鸽AI版",
+      "title": "《王者万象棋》S2版本，5分钟毕业！常小娥全局公式运营详解！",
+      "desc": "《王者万象棋》S2版本，5分钟毕业！常小娥全局公式运营详解！",
       "featured": false
     },
     {
@@ -703,36 +733,6 @@
       "author": "爱吃瓜的大师",
       "title": "万象棋S2 更新速览｜棋盘幻化、皮肤上新，12月10日正式上线",
       "desc": "太乙上新棋手，建木阵营来袭，万象棋s2将于12月10日正式上线！",
-      "featured": false
-    },
-    {
-      "id": "BV11v1jzpENS",
-      "url": "https://www.bilibili.com/video/BV11v1jzpENS",
-      "level": "进阶",
-      "tag": "版本更新",
-      "author": "万象懂哥",
-      "title": "S1顶端局前三率：嬴律11个版本全在前三，6版第一",
-      "desc": "王者万象棋S1哪个棋手前三率最高？S1回顾第3期，用动态柱状图看每个版本顶端局前三率排名怎么换。嬴律",
-      "featured": false
-    },
-    {
-      "id": "BV14W1Gz5Ed5",
-      "url": "https://www.bilibili.com/video/BV14W1Gz5Ed5",
-      "level": "进阶",
-      "tag": "版本更新",
-      "author": "格温的录像机",
-      "title": "[录播] taoz（王者万象棋） 2026-11-29 07点场 版本的顺行者",
-      "desc": "直播回放\n版本的顺行者",
-      "featured": false
-    },
-    {
-      "id": "BV1G61PzhEVV",
-      "url": "https://www.bilibili.com/video/BV1G61PzhEVV",
-      "level": "进阶",
-      "tag": "版本更新",
-      "author": "格温的录像机",
-      "title": "[录播] taoz（王者万象棋） 2026-11-28 07点场 版本的顺行者",
-      "desc": "直播回放\n版本的顺行者",
       "featured": false
     }
   ],
