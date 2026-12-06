@@ -506,6 +506,16 @@
       "featured": false
     },
     {
+      "id": "BV1JiCuzQEdJ",
+      "url": "https://www.bilibili.com/video/BV1JiCuzQEdJ",
+      "level": "进阶",
+      "tag": "打法",
+      "author": "照夜王者万象棋",
+      "title": "帝临红豆",
+      "desc": "帝临突破上限#王者万象棋#万象新星创作团#王者万象棋上分指南",
+      "featured": false
+    },
+    {
       "id": "BV1F4khz5E4k",
       "url": "https://www.bilibili.com/video/BV1F4khz5E4k",
       "level": "冲分",
@@ -513,6 +523,26 @@
       "author": "小良王者万象棋",
       "title": "S2最强快攻玩法，大河牛魔射！学会运营，万象棋新赛季快人一步！",
       "desc": "-",
+      "featured": false
+    },
+    {
+      "id": "BV1Puk4zgE7c",
+      "url": "https://www.bilibili.com/video/BV1Puk4zgE7c",
+      "level": "冲分",
+      "tag": "打法",
+      "author": "脱鸽AI版",
+      "title": "王者万象棋S2，天梯上分核心！扭蛋狂欢全解析！上",
+      "desc": "S2多花点时间研究各种扭蛋的玩法最重要！",
+      "featured": false
+    },
+    {
+      "id": "BV1TjCTzoEsc",
+      "url": "https://www.bilibili.com/video/BV1TjCTzoEsc",
+      "level": "入门",
+      "tag": "打法",
+      "author": "叫我药老湿叭",
+      "title": "一期偏向于新手万象棋的教学",
+      "desc": "",
       "featured": false
     },
     {
@@ -556,6 +586,16 @@
       "featured": false
     },
     {
+      "id": "BV1fiCuzDEQD",
+      "url": "https://www.bilibili.com/video/BV1fiCuzDEQD",
+      "level": "冲分",
+      "tag": "新棋手",
+      "author": "万象懂哥",
+      "title": "赛季末各段位选谁上分最快？四个段位都是嬴律第一",
+      "desc": "王者万象棋赛季末各段位上分效率：王者营地棋手榜12月5日全天，所有段位、钻石以上、王者以上、王者30",
+      "featured": false
+    },
+    {
       "id": "BV1kBCwzTEPT",
       "url": "https://www.bilibili.com/video/BV1kBCwzTEPT",
       "level": "冲分",
@@ -563,16 +603,6 @@
       "author": "vicky凤凰",
       "title": "#游戏破壁计划 #王者万象棋 #逆风翻盘的技能 #登顶阵容 #冠军奖杯",
       "desc": "-",
-      "featured": false
-    },
-    {
-      "id": "BV1UHkxzGEwg",
-      "url": "https://www.bilibili.com/video/BV1UHkxzGEwg",
-      "level": "进阶",
-      "tag": "新棋手",
-      "author": "肉包喵动漫",
-      "title": "【伊莫】诸葛亮绝对是万象棋里面施法最快的四阶英雄卡牌法师 几秒一个大招元气弹 配合阵容搭配超标",
-      "desc": "",
       "featured": false
     },
     {
@@ -626,6 +656,36 @@
       "featured": false
     },
     {
+      "id": "BV1WnCNzjE2Y",
+      "url": "https://www.bilibili.com/video/BV1WnCNzjE2Y",
+      "level": "冲分",
+      "tag": "版本更新",
+      "author": "五年游戏解说",
+      "title": "S2赛季T0上分阵容镜四三阵营！！！",
+      "desc": "新版本镜的四无阵营由宫本、小明、金蝉和阿轲组成，但是S2赛季宫本是四阶英雄，比较难搜到，而且新版本棋",
+      "featured": false
+    },
+    {
+      "id": "BV19kCNzcEkw",
+      "url": "https://www.bilibili.com/video/BV19kCNzcEkw",
+      "level": "进阶",
+      "tag": "版本更新",
+      "author": "RW侠简单",
+      "title": "【王者万象棋】S2赛季开服抢先指南！没玩过体验服也能看懂的5套强势老阵容全解",
+      "desc": "大家好，我是RW侠简单！\n本期视频全部素材来自S2体验服高分训练赛（对手包含线下总决赛亚军白兔与一众",
+      "featured": false
+    },
+    {
+      "id": "BV1drCTzzEpr",
+      "url": "https://www.bilibili.com/video/BV1drCTzzEpr",
+      "level": "进阶",
+      "tag": "版本更新",
+      "author": "格温的录像机",
+      "title": "[录播] taoz（王者万象棋） 2026-12-06 07点场 版本的顺行者",
+      "desc": "直播回放\n版本的顺行者",
+      "featured": false
+    },
+    {
       "id": "BV12bCwzVE31",
       "url": "https://www.bilibili.com/video/BV12bCwzVE31",
       "level": "进阶",
@@ -673,66 +733,6 @@
       "author": "脱鸽AI版",
       "title": "《王者万象棋》S2版本，5分钟毕业！常小娥全局公式运营详解！",
       "desc": "《王者万象棋》S2版本，5分钟毕业！常小娥全局公式运营详解！",
-      "featured": false
-    },
-    {
-      "id": "BV1Yqk6ztEwM",
-      "url": "https://www.bilibili.com/video/BV1Yqk6ztEwM",
-      "level": "进阶",
-      "tag": "版本更新",
-      "author": "王哥368",
-      "title": "建木造神！万象棋S2赛季版本信息全览！ #王者万象棋S2赛季12月10日上线  #万象新星创作团 #王者万象棋",
-      "desc": "-",
-      "featured": false
-    },
-    {
-      "id": "BV1XXkqzSE6y",
-      "url": "https://www.bilibili.com/video/BV1XXkqzSE6y",
-      "level": "进阶",
-      "tag": "版本更新",
-      "author": "格温的录像机",
-      "title": "[录播] taoz（王者万象棋） 2026-12-03 07点场 版本的顺行者",
-      "desc": "直播回放\n版本的顺行者",
-      "featured": false
-    },
-    {
-      "id": "BV1Dx1zzoEAN",
-      "url": "https://www.bilibili.com/video/BV1Dx1zzoEAN",
-      "level": "进阶",
-      "tag": "版本更新",
-      "author": "格温的录像机",
-      "title": "[录播] taoz（王者万象棋） 2026-12-02 07点场 版本的顺行者",
-      "desc": "直播回放\n版本的顺行者",
-      "featured": false
-    },
-    {
-      "id": "BV1fv1hzUEV8",
-      "url": "https://www.bilibili.com/video/BV1fv1hzUEV8",
-      "level": "进阶",
-      "tag": "版本更新",
-      "author": "格温的录像机",
-      "title": "[录播] taoz（王者万象棋） 2026-12-01 07点场 版本的顺行者",
-      "desc": "直播回放\n版本的顺行者",
-      "featured": false
-    },
-    {
-      "id": "BV1rP1DzrE2K",
-      "url": "https://www.bilibili.com/video/BV1rP1DzrE2K",
-      "level": "进阶",
-      "tag": "版本更新",
-      "author": "格温的录像机",
-      "title": "[录播] taoz（王者万象棋） 2026-11-30 07点场 版本的顺行者",
-      "desc": "直播回放\n版本的顺行者",
-      "featured": false
-    },
-    {
-      "id": "BV1fZ1CzHEEL",
-      "url": "https://www.bilibili.com/video/BV1fZ1CzHEEL",
-      "level": "进阶",
-      "tag": "版本更新",
-      "author": "爱吃瓜的大师",
-      "title": "万象棋S2 更新速览｜棋盘幻化、皮肤上新，12月10日正式上线",
-      "desc": "太乙上新棋手，建木阵营来袭，万象棋s2将于12月10日正式上线！",
       "featured": false
     }
   ],
