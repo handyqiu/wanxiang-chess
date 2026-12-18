@@ -436,6 +436,16 @@
   ],
   "videos": [
     {
+      "id": "BV1j1UhzXEpY",
+      "url": "https://www.bilibili.com/video/BV1j1UhzXEpY",
+      "level": "入门",
+      "tag": "打法",
+      "author": "歪掰掰",
+      "title": "【王者万象棋】新赛季95%胜率稳定吃分李信太乙公式化打法，全流程保姆级对战教学解说！41次投币新手一波也能养出大李信？",
+      "desc": "",
+      "featured": false
+    },
+    {
       "id": "BV1nLCkzLEEM",
       "url": "https://www.bilibili.com/video/BV1nLCkzLEEM",
       "level": "冲分",
@@ -526,6 +536,16 @@
       "featured": false
     },
     {
+      "id": "BV1qcmfzYEr1",
+      "url": "https://www.bilibili.com/video/BV1qcmfzYEr1",
+      "level": "进阶",
+      "tag": "打法",
+      "author": "阳雷王者万象棋",
+      "title": "s2姜导公孙离创始人",
+      "desc": "姜导轻松养999级公孙离！大河干将射非常强！#王者万象棋#王者万象棋上分指南#万象新星创作团#阳雷#",
+      "featured": false
+    },
+    {
       "id": "BV14cmZzyEWw",
       "url": "https://www.bilibili.com/video/BV14cmZzyEWw",
       "level": "入门",
@@ -543,16 +563,6 @@
       "author": "苏雨欣晨",
       "title": "【万象棋绝活运营】王牌对决最无悬念的一局！三家天胡，可惜神临！！！",
       "desc": "",
-      "featured": false
-    },
-    {
-      "id": "BV1qcmfzYEr1",
-      "url": "https://www.bilibili.com/video/BV1qcmfzYEr1",
-      "level": "进阶",
-      "tag": "打法",
-      "author": "阳雷王者万象棋",
-      "title": "s2姜导公孙离创始人",
-      "desc": "姜导轻松养999级公孙离！大河干将射非常强！#王者万象棋#王者万象棋上分指南#万象新星创作团#阳雷#",
       "featured": false
     },
     {
@@ -583,16 +593,6 @@
       "author": "一只爱玩王者的博士生",
       "title": "万象棋网课day1｜零基础太乙教学",
       "desc": "-",
-      "featured": false
-    },
-    {
-      "id": "BV1gXUbzgEfF",
-      "url": "https://www.bilibili.com/video/BV1gXUbzgEfF",
-      "level": "进阶",
-      "tag": "打法",
-      "author": "痛苦先知金老师",
-      "title": "【万象棋绝活运营】太乙扭蛋模拟器：60币一炉能出什么",
-      "desc": "太乙一炉到底能开出什么？先别背表——输入你手里的扭蛋币，让模拟器按规则跑一遍。\n\n▶ 站内 Toy「",
       "featured": false
     },
     {
@@ -636,6 +636,26 @@
       "featured": false
     },
     {
+      "id": "BV1g8UtzTEb4",
+      "url": "https://www.bilibili.com/video/BV1g8UtzTEb4",
+      "level": "入门",
+      "tag": "新棋手",
+      "author": "紫藤追剧",
+      "title": "王者万象棋蒙犽,逐鹿新主C #王者万象棋#王者万象棋正式上线#万象棋阵容大赛#万象新星创作团#王者万象棋新手攻略",
+      "desc": "",
+      "featured": false
+    },
+    {
+      "id": "BV1opmZzbEj5",
+      "url": "https://www.bilibili.com/video/BV1opmZzbEj5",
+      "level": "入门",
+      "tag": "新棋手",
+      "author": "紫藤追剧",
+      "title": "王者万象棋神器强度排行,有些神器纯陷阱_ #王者万象棋#王者万象棋正式上线#王者万象棋新手攻略#万象新星创作团",
+      "desc": "",
+      "featured": false
+    },
+    {
       "id": "BV19bmZzsEjQ",
       "url": "https://www.bilibili.com/video/BV19bmZzsEjQ",
       "level": "冲分",
@@ -646,32 +666,12 @@
       "featured": false
     },
     {
-      "id": "BV1KrmdzzEF8",
-      "url": "https://www.bilibili.com/video/BV1KrmdzzEF8",
-      "level": "入门",
-      "tag": "新棋手",
-      "author": "王者荣耀六千场貂蝉",
-      "title": "王者万象棋新赛季怎么玩？新英雄桑启，伽罗，宫本，晟！海月还是主力军",
-      "desc": "-",
-      "featured": false
-    },
-    {
       "id": "BV1mBmdz6EKJ",
       "url": "https://www.bilibili.com/video/BV1mBmdz6EKJ",
       "level": "冲分",
       "tag": "新棋手",
       "author": "平平安-王者万象棋",
       "title": "S2新赛季棋手阿离最强阵容之阿离伞自己",
-      "desc": "",
-      "featured": false
-    },
-    {
-      "id": "BV1J4mXzHEQM",
-      "url": "https://www.bilibili.com/video/BV1J4mXzHEQM",
-      "level": "冲分",
-      "tag": "新棋手",
-      "author": "笔声史尘",
-      "title": "万象棋s2开服答案！从夯到拉，全棋手阵容梯度排行",
       "desc": "",
       "featured": false
     },
@@ -716,23 +716,23 @@
       "featured": false
     },
     {
-      "id": "BV1kSmdzAE87",
-      "url": "https://www.bilibili.com/video/BV1kSmdzAE87",
+      "id": "BV1SBmZzEE4R",
+      "url": "https://www.bilibili.com/video/BV1SBmZzEE4R",
       "level": "进阶",
       "tag": "版本更新",
-      "author": "公路猫",
-      "title": "王者万象棋攻略：S2姜导韩信撕裂流，全员撕裂等级起飞",
-      "desc": "姜导韩信撕裂流全拆解：\n韩信普攻技能附伤口，2层触发撕裂。\n干将莫邪双剑·雄、裴擒虎被动、暃40级邻",
+      "author": "策马归林王者万象棋",
+      "title": "王者万象棋两款传说皮肤来了！#王者万象棋S2版本正式开启 #万象新星创作团 #王者万象棋",
+      "desc": "-",
       "featured": false
     },
     {
-      "id": "BV1Y3mfzdEc7",
-      "url": "https://www.bilibili.com/video/BV1Y3mfzdEc7",
+      "id": "BV1kQU8zfEbD",
+      "url": "https://www.bilibili.com/video/BV1kQU8zfEbD",
       "level": "冲分",
       "tag": "版本更新",
-      "author": "Ace丨王牌",
-      "title": "这李信居然穿了滑板鞋？#王者万象棋#王者万象棋s2版本正式开启#万象棋趣味时刻#王者万象棋上分指南#万象新星创作团",
-      "desc": "-",
+      "author": "万象棋巅峰速报",
+      "title": "【巅峰日报】S2第五期｜ 榜首仅差1分！3244场巅峰赛数据，谁才是登顶率最高的棋手？",
+      "desc": "王者万象棋S2赛季巅峰赛第五天（12月17日）\n本期看点：\n巅峰前50排名及升降变化\n连续五天进入前",
       "featured": false
     }
   ],
