@@ -436,6 +436,16 @@
   ],
   "videos": [
     {
+      "id": "BV1GNSGzwEwg",
+      "url": "https://www.bilibili.com/video/BV1GNSGzwEwg",
+      "level": "进阶",
+      "tag": "版本更新",
+      "author": "孙悟方",
+      "title": "【王者万象棋】S2版本如何进行对局bp？最通用思路，一期视频让你直接了解！",
+      "desc": "直播间：https://live.bilibili.com/21699623\n每天18点-次日3点直",
+      "featured": true
+    },
+    {
       "id": "BV1b8UUzoERS",
       "url": "https://www.bilibili.com/video/BV1b8UUzoERS",
       "level": "入门",
@@ -556,6 +566,16 @@
       "featured": false
     },
     {
+      "id": "BV1CdSMz6E6t",
+      "url": "https://www.bilibili.com/video/BV1CdSMz6E6t",
+      "level": "冲分",
+      "tag": "打法",
+      "author": "王哥368",
+      "title": "法爆美人！超好上分阿离法爆妲己流！#王者万象棋上分指南 #王者万象棋 #万象新星创作团",
+      "desc": "-",
+      "featured": false
+    },
+    {
       "id": "BV1JWSMzYEsC",
       "url": "https://www.bilibili.com/video/BV1JWSMzYEsC",
       "level": "进阶",
@@ -576,23 +596,13 @@
       "featured": false
     },
     {
-      "id": "BV189USzFEVN",
-      "url": "https://www.bilibili.com/video/BV189USzFEVN",
-      "level": "入门",
-      "tag": "打法",
-      "author": "曹操大表哥丶",
-      "title": "千级盘古养成！围绕一张三阶卡构筑，小妲己-建木盘古教学！",
-      "desc": "点赞关注不迷路~",
-      "featured": false
-    },
-    {
-      "id": "BV1JSS3zGEQg",
-      "url": "https://www.bilibili.com/video/BV1JSS3zGEQg",
+      "id": "BV1gLS5zAEFX",
+      "url": "https://www.bilibili.com/video/BV1gLS5zAEFX",
       "level": "进阶",
       "tag": "打法",
-      "author": "狮酱亦未寝",
-      "title": "开局就送金扁鹊？万象棋最离谱的玩法！",
-      "desc": "-",
+      "author": "冰队-王者万象棋",
+      "title": "【万象棋绝活运营】复活拉满 皇城PK 钻石狂潮草根安琪拉",
+      "desc": "",
       "featured": false
     },
     {
@@ -613,6 +623,16 @@
       "author": "宙宙爱看又爱玩",
       "title": "S2万象棋最强公式化打法《昭君七五至尊》全员5阶全屏技能",
       "desc": "",
+      "featured": false
+    },
+    {
+      "id": "BV1tgSYzEERp",
+      "url": "https://www.bilibili.com/video/BV1tgSYzEERp",
+      "level": "冲分",
+      "tag": "新棋手",
+      "author": "苏凌游戏解说",
+      "title": "万象棋S2棋手安琪拉最强玩法—《安琪拉养猪流》",
+      "desc": "-",
       "featured": false
     },
     {
@@ -646,6 +666,16 @@
       "featured": false
     },
     {
+      "id": "BV1B3S3zME25",
+      "url": "https://www.bilibili.com/video/BV1B3S3zME25",
+      "level": "进阶",
+      "tag": "新棋手",
+      "author": "白鸽90964",
+      "title": "新棋手七号最逆天的玩法，超标量子纠缠！【王者万象棋】",
+      "desc": "万象棋粉丝群1091675052",
+      "featured": false
+    },
+    {
       "id": "BV1s6S3zEEMM",
       "url": "https://www.bilibili.com/video/BV1s6S3zEEMM",
       "level": "进阶",
@@ -653,16 +683,6 @@
       "author": "执笔粉红颜",
       "title": "瑶妹的装备能共享给满装备队友吗？#万象棋趣味日常 #王者万象棋 #王者万象棋正式上线 #王者万象棋日常 #原来你也玩万象棋",
       "desc": "瑶妹的装备能共享给满装备队友吗？#万象棋趣味日常 #王者万象棋 #王者万象棋正式上线 #王者万象棋日",
-      "featured": false
-    },
-    {
-      "id": "BV1uWSTzyEq2",
-      "url": "https://www.bilibili.com/video/BV1uWSTzyEq2",
-      "level": "进阶",
-      "tag": "新棋手",
-      "author": "公路猫",
-      "title": "王者万象棋攻略：盘古双阵营炼丹流",
-      "desc": "盘古双阵营炼丹流全拆解：\n棋手姜导，开局用钦定主角指定李元芳，之后每打出两张英雄牌或效果牌主角等级加",
       "featured": false
     },
     {
@@ -676,63 +696,43 @@
       "featured": false
     },
     {
-      "id": "BV1qRSazbEzg",
-      "url": "https://www.bilibili.com/video/BV1qRSazbEzg",
+      "id": "BV1xRSMzGECf",
+      "url": "https://www.bilibili.com/video/BV1xRSMzGECf",
       "level": "进阶",
       "tag": "新棋手",
-      "author": "程_米汤",
-      "title": "王者万象棋S2 避坑毒攻略 太乙 河洛三兄弟 李信 木兰 司空震",
-      "desc": "还在学太乙的河洛三兄弟？越打分掉得越快！\n很多小伙伴照搬网上攻略直接冲，结果血量崩盘、拿不到牌，直接",
+      "author": "王者万象棋我不是狙神",
+      "title": "万象棋上最有仪式感的圣诞节",
+      "desc": "【万象棋・棋盘偏爱录 EP.93】这一期聊圣诞节，阵容是姜导钦定老夫子的反伤流：开局把「钦定主角」打",
       "featured": false
     },
     {
-      "id": "BV1UYSFzWEN5",
-      "url": "https://www.bilibili.com/video/BV1UYSFzWEN5",
+      "id": "BV1uWSTzyEq2",
+      "url": "https://www.bilibili.com/video/BV1uWSTzyEq2",
       "level": "进阶",
-      "tag": "版本更新",
-      "author": "歪掰掰",
-      "title": "【王者万象棋】新版本95%胜率香香最正确的开枪公式化打法，轮椅吃分！",
-      "desc": "",
+      "tag": "新棋手",
+      "author": "公路猫",
+      "title": "王者万象棋攻略：盘古双阵营炼丹流",
+      "desc": "盘古双阵营炼丹流全拆解：\n棋手姜导，开局用钦定主角指定李元芳，之后每打出两张英雄牌或效果牌主角等级加",
       "featured": false
     },
     {
-      "id": "BV1JTU5zyEZU",
-      "url": "https://www.bilibili.com/video/BV1JTU5zyEZU",
+      "id": "BV1ZeSGz3EHW",
+      "url": "https://www.bilibili.com/video/BV1ZeSGz3EHW",
       "level": "进阶",
-      "tag": "版本更新",
-      "author": "歪掰掰",
-      "title": "【王者万象棋】95%胜率轮椅吃分阵容建木大河混搭开团射公式化打法！激光削弱狙击才是最优解！",
-      "desc": "",
+      "tag": "新棋手",
+      "author": "爱潜水的古手川千纱",
+      "title": "从夯到拉评价王者万象棋-棋手篇（1）",
+      "desc": "主观到爆炸的排名，切勿拿去上分",
       "featured": false
     },
     {
-      "id": "BV1Xam2z9Edn",
-      "url": "https://www.bilibili.com/video/BV1Xam2z9Edn",
+      "id": "BV1Z8SgzKEzd",
+      "url": "https://www.bilibili.com/video/BV1Z8SgzKEzd",
       "level": "进阶",
-      "tag": "版本更新",
-      "author": "歪掰掰",
-      "title": "【王者万象棋】95%胜率伞李信公式化打法，全流程对战解说！李信新版到底是加强还是削弱？",
-      "desc": "",
-      "featured": false
-    },
-    {
-      "id": "BV1yPUrzhEDd",
-      "url": "https://www.bilibili.com/video/BV1yPUrzhEDd",
-      "level": "进阶",
-      "tag": "版本更新",
-      "author": "馒头神mts",
-      "title": "万象棋12月22日体验服更新",
-      "desc": "",
-      "featured": false
-    },
-    {
-      "id": "BV1ZLSwzCE65",
-      "url": "https://www.bilibili.com/video/BV1ZLSwzCE65",
-      "level": "冲分",
-      "tag": "版本更新",
-      "author": "欧根er",
-      "title": "S2巅峰赛讲解/瑶妹撕裂射999公孙离大战赢律蒙犽，机器头血克控制阵容，打不过版本之子啊！【王者万象棋】【万象棋绝活运营】",
-      "desc": "没办法 机器头太克制了。。认了！",
+      "tag": "新棋手",
+      "author": "痛苦先知金老师",
+      "title": "万象棋绝活运营：一张表看懂阿离：枫叶舞换绑、惊鸿游龙、六级三选一，开局别给错伞",
+      "desc": "阿离基础介绍：枫叶舞纸伞绑定与出售换绑、受最大生命20%伤害获护盾转移、惊鸿游龙3/5/9/15击败",
       "featured": false
     }
   ],
