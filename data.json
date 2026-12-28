@@ -436,6 +436,16 @@
   ],
   "videos": [
     {
+      "id": "BV1Nh1ZzTEaM",
+      "url": "https://www.bilibili.com/video/BV1Nh1ZzTEaM",
+      "level": "入门",
+      "tag": "打法",
+      "author": "歪掰掰",
+      "title": "【王者万象棋】新版100%吃分打法周小鱼无阵营高效上分，全流程保姆级对战教学解说！斐跳后排轻松秒杀C位？",
+      "desc": "",
+      "featured": false
+    },
+    {
       "id": "BV1b8UUzoERS",
       "url": "https://www.bilibili.com/video/BV1b8UUzoERS",
       "level": "入门",
@@ -526,23 +536,13 @@
       "featured": false
     },
     {
-      "id": "BV1bDCjzsEyP",
-      "url": "https://www.bilibili.com/video/BV1bDCjzsEyP",
-      "level": "进阶",
+      "id": "BV1VG1ZzJEAo",
+      "url": "https://www.bilibili.com/video/BV1VG1ZzJEAo",
+      "level": "入门",
       "tag": "打法",
-      "author": "金色梧桐越记",
-      "title": "王者万象棋S2赛季无限复活打法",
-      "desc": "-",
-      "featured": false
-    },
-    {
-      "id": "BV1C5SJzMEXV",
-      "url": "https://www.bilibili.com/video/BV1C5SJzMEXV",
-      "level": "冲分",
-      "tag": "打法",
-      "author": "白鸽90964",
-      "title": "全网首发七号最强思路，虚空升级来了！【王者万象棋】",
-      "desc": "万象棋粉丝群1091675052",
+      "author": "终岁无时闲",
+      "title": "【万象棋绝活运营】S2最强马可养猪变阵，999女娲新皇登基！全局实战教学",
+      "desc": "",
       "featured": false
     },
     {
@@ -556,42 +556,12 @@
       "featured": false
     },
     {
-      "id": "BV1tk27zhE4g",
-      "url": "https://www.bilibili.com/video/BV1tk27zhE4g",
+      "id": "BV1po1fzMEtH",
+      "url": "https://www.bilibili.com/video/BV1po1fzMEtH",
       "level": "进阶",
       "tag": "打法",
-      "author": "王者万象棋我不是狙神",
-      "title": "Ep20-逆势录-法相天威一打六",
-      "desc": "【万象棋・逆势录 EP20】开局日落海加河洛，我本来想走大河开团，牌一直不顺，第一次拍卖连建木后羿都",
-      "featured": false
-    },
-    {
-      "id": "BV1bn2EzeEaR",
-      "url": "https://www.bilibili.com/video/BV1bn2EzeEaR",
-      "level": "冲分",
-      "tag": "打法",
-      "author": "光影幻奏",
-      "title": "2026-12-27 10-24-57 王者万象棋 S2赛季上分",
-      "desc": "",
-      "featured": false
-    },
-    {
-      "id": "BV19x27z3Eyt",
-      "url": "https://www.bilibili.com/video/BV19x27z3Eyt",
-      "level": "入门",
-      "tag": "打法",
-      "author": "999万象棋",
-      "title": "2026-12-26 19-14-28 新手必看~王者万象棋-正在教学~_segment_01",
-      "desc": "-",
-      "featured": false
-    },
-    {
-      "id": "BV1gw2Hz5EBs",
-      "url": "https://www.bilibili.com/video/BV1gw2Hz5EBs",
-      "level": "进阶",
-      "tag": "打法",
-      "author": "冰队-王者万象棋",
-      "title": "【万象棋绝活运营】肩扛重塔 肥肥撤离 钻石狂潮逐鹿毒奶",
+      "author": "寒江吖",
+      "title": "新版锦囊妙计！三分依旧无敌！【万象棋绝活运营】",
       "desc": "",
       "featured": false
     },
@@ -636,43 +606,43 @@
       "featured": false
     },
     {
-      "id": "BV19PUQz3E1Q",
-      "url": "https://www.bilibili.com/video/BV19PUQz3E1Q",
+      "id": "BV1ig2FzbE84",
+      "url": "https://www.bilibili.com/video/BV1ig2FzbE84",
+      "level": "进阶",
+      "tag": "新棋手",
+      "author": "执笔粉红颜",
+      "title": "原来激发周瑜不是坑，姜导才是？阿离激发周瑜很强啊！#万象棋趣味日常 #王者万象棋 #王者万象棋正式上线 #王者万象棋日常 #原来你也玩万象棋",
+      "desc": "原来激发周瑜不是坑，姜导才是？阿离激发周瑜很强啊！#万象棋趣味日常 #王者万象棋 #王者万象棋正式上",
+      "featured": false
+    },
+    {
+      "id": "BV1EA1ZzxEKc",
+      "url": "https://www.bilibili.com/video/BV1EA1ZzxEKc",
+      "level": "进阶",
+      "tag": "新棋手",
+      "author": "公路猫",
+      "title": "王者万象棋攻略：阿离伞暃瞬秒全场",
+      "desc": "阿离伞暃全拆解：\n五个常驻位：暃、裴擒虎、瑶、金蝉、神巫·云中神君；另外两个位置看每局禁用，从能提升",
+      "featured": false
+    },
+    {
+      "id": "BV1cq1ZzAEJE",
+      "url": "https://www.bilibili.com/video/BV1cq1ZzAEJE",
       "level": "入门",
       "tag": "新棋手",
-      "author": "鹿东王者万象棋",
-      "title": "王者万象棋S2：新棋手七号即将登场，李信猴子直升T0！【万象棋新手教学】【万象棋阵容教学】",
-      "desc": "鹿东频道，励志做王者万象棋最专业的教学频道，一期视频学会一套阵容，欢迎关注，做初创股东，阿东会眼熟你",
-      "featured": false
-    },
-    {
-      "id": "BV1iZ2LzrEYB",
-      "url": "https://www.bilibili.com/video/BV1iZ2LzrEYB",
-      "level": "进阶",
-      "tag": "新棋手",
-      "author": "墨染伤别",
-      "title": "s2王者万象棋众求五阶英雄全锐评来啦！",
+      "author": "万象棋ZN",
+      "title": "保C最强棋手阿离思路教学！",
       "desc": "-",
       "featured": false
     },
     {
-      "id": "BV1eU2EzLE45",
-      "url": "https://www.bilibili.com/video/BV1eU2EzLE45",
+      "id": "BV1Mp1ZzkEvC",
+      "url": "https://www.bilibili.com/video/BV1Mp1ZzkEvC",
       "level": "进阶",
       "tag": "新棋手",
-      "author": "卓越音乐空间",
-      "title": "万象棋S2棋手阿离，17位主C ，到底谁是王者？",
-      "desc": "",
-      "featured": false
-    },
-    {
-      "id": "BV1w52JztEkE",
-      "url": "https://www.bilibili.com/video/BV1w52JztEkE",
-      "level": "进阶",
-      "tag": "新棋手",
-      "author": "努力的小沈同学ovo",
-      "title": "嫦小娥日落海四区兄弟最后的焚决，莱西奥才是最终赢家？世界上最无能的棋手来了，没办法我是一个无能的人",
-      "desc": "-",
+      "author": "游戏鉴赏家-鸡蛋",
+      "title": "s2赛季阵容推荐丨十套阵容实战指南",
+      "desc": "同样是给武则天投古币，老夫子和公孙离怎么分装备？可以对照第一套和第十套看。每套先摆站位，再讲关键机制",
       "featured": false
     },
     {
@@ -706,33 +676,63 @@
       "featured": false
     },
     {
-      "id": "BV16i2jz1Ew2",
-      "url": "https://www.bilibili.com/video/BV16i2jz1Ew2",
+      "id": "BV1B32wziEQa",
+      "url": "https://www.bilibili.com/video/BV1B32wziEQa",
+      "level": "进阶",
+      "tag": "版本更新",
+      "author": "万象盲侠",
+      "title": "万象棋S2赛季 常小娥  千分局版本答案",
+      "desc": "",
+      "featured": false
+    },
+    {
+      "id": "BV1jK1ZzWE8K",
+      "url": "https://www.bilibili.com/video/BV1jK1ZzWE8K",
+      "level": "入门",
+      "tag": "版本更新",
+      "author": "鹿东王者万象棋",
+      "title": "王者万象棋S2：多次削弱依然T0，吃鸡榜必学的建木蒙犽【万象棋新手教学】【万象棋阵容教学】",
+      "desc": "鹿东频道，励志做王者万象棋最专业的教学频道，一期视频学会一套阵容，欢迎关注，做初创股东，阿东会眼熟你",
+      "featured": false
+    },
+    {
+      "id": "BV1Kx1Zz6EH8",
+      "url": "https://www.bilibili.com/video/BV1Kx1Zz6EH8",
       "level": "冲分",
       "tag": "版本更新",
-      "author": "策马归林王者万象棋",
-      "title": "阿离伞艾琳。#王者万象棋上分指南 #王者万象棋 #万象新星创作团#王者万象棋S2版本正式开启",
+      "author": "瓦头大了",
+      "title": "万象棋绝活黑科技阵容，血量消失术现世！阿离伞暃才是版本答案 赢律建木后羿！不费手不费脑，视频结尾包含阵容一图流，全方位细节上分攻略",
       "desc": "-",
       "featured": false
     },
     {
-      "id": "BV1wY2Ez4EFC",
-      "url": "https://www.bilibili.com/video/BV1wY2Ez4EFC",
-      "level": "入门",
+      "id": "BV1jP1ZzREWF",
+      "url": "https://www.bilibili.com/video/BV1jP1ZzREWF",
+      "level": "进阶",
       "tag": "版本更新",
-      "author": "大胡子解说",
-      "title": "【万象棋绝活运营】阿离伞999李白全局教学 版本天花板 【王者万象棋】",
-      "desc": "阿离伞999李白全局教学 版本天花板 【王者万象棋】",
+      "author": "万象棋小灰灰",
+      "title": "无需牌运的稳定吃分阵容——【阿离伞炸盾曜】",
+      "desc": "#王者万象棋 #王者万象棋荣耀王牌计划 #王者万象棋S2版本正式开启 #万象棋高光时刻绝活 #王者万",
       "featured": false
     },
     {
-      "id": "BV1aG2jzwEN5",
-      "url": "https://www.bilibili.com/video/BV1aG2jzwEN5",
+      "id": "BV1MH1ZzVEhB",
+      "url": "https://www.bilibili.com/video/BV1MH1ZzVEhB",
+      "level": "冲分",
+      "tag": "版本更新",
+      "author": "啥子-游戏资讯",
+      "title": "王者万象棋_S2上分阵容TOP5",
+      "desc": "#王者万象棋#万象新星创作团#王者玩象棋上分指南#王者玩象棋s2版本正式开启",
+      "featured": false
+    },
+    {
+      "id": "BV1SA1fz5Eyw",
+      "url": "https://www.bilibili.com/video/BV1SA1fz5Eyw",
       "level": "进阶",
       "tag": "版本更新",
-      "author": "肥鱼万象棋",
-      "title": "三个最能打的棋手，各自靠什么吃分",
-      "desc": "近7天81120场，只看棋手：嬴律、阿离、姜导各自靠哪套牌吃分，最后给一套嬴律的招牌阵容——马可波罗",
+      "author": "痛苦先知金老师",
+      "title": "万象棋绝活运营：阿离三套阵容怎么选？低费妲己、单核守约、抄作业李信",
+      "desc": "阿离三套阵容怎么选：低费快成型看妲己（官网使用热度58430），远程单核看守约（30109），照当前",
       "featured": false
     }
   ],
